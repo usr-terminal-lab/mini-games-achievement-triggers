@@ -1,17 +1,23 @@
-# Mini Games · Achievement Triggers
+# Mini Games · Achievement Trigger Conditions
 
-The achievement trigger condition table for **Mini Games** (the 17-game single-file browser collection).
+Trigger condition table for the achievements in **Mini Games** (the 17-game single-file browser collection).
 
-- **Frozen at v1.0.0** — this repository is a reference document, not the game itself. The table here describes what actually happens in the game code, it does not change it.
-- **Contributions are welcome** — open an issue with the achievement id, the game, the exact condition you think it should have, and how you verified it. Pull requests that only edit the table (correct a condition, add a missing trigger point, mark a known bug) are accepted.
-- **No new versions of this repo** — v1.0.0 stays the latest release. The table keeps evolving in `main`; the release is a snapshot, not a version line.
+## Status: frozen, but updated on request
 
-## Files
+- **No new versions.** `v1.0.0` is and stays the latest release. There will be no v1.0.1, v1.1.0 or any other version of this repository.
+- **The table is not abandoned.** If anyone opens an issue asking for a condition to be added, corrected or explained, the table in `main` is updated **right away** — same v1.0.0 release, no version bump.
+- **Table only.** This repository documents what the game code does; it does not ship the game and does not change game behaviour.
+
+## What is inside
 
 | File | What it is |
 |---|---|
-| `ACHIEVEMENTS.md` | The full 20-achievement table: id, name, exact trigger condition, where in the code it fires, current status |
-| `CONTRIBUTING.md` | How to report a wrong or missing trigger |
+| `ACHIEVEMENTS.md` | All 20 achievements: id, exact trigger condition, where in `shell120.js` the check runs, current status |
+| `CONTRIBUTING.md` | What to put in an issue so a wrong or missing trigger can be fixed in one pass |
+
+## Asking for a change
+
+Open an issue with the achievement id (e.g. `best5`, `allgames`, `nohelp`), what you expected, what actually happened, and a screenshot if you have one. Table-only pull requests are accepted as well.
 
 ## Related
 
@@ -23,4 +29,4 @@ The achievement trigger condition table for **Mini Games** (the 17-game single-f
 - Each achievement: **+50 points**
 - Each finished game: **+10 points**
 - Daily challenge completion: **+120 points**
-- Level formula: `level = floor(sqrt(points / 100)) + 1`, so level 5 needs 1600 points
+- Level formula: `level = floor(sqrt(points / 100)) + 1` — level 5 needs 1600 points
