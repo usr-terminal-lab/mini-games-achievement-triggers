@@ -2,6 +2,13 @@
 
 Trigger condition table for the achievements in **Mini Games** (the 17-game single-file browser collection).
 
+## Preview
+
+The whole table, 20 achievements, rendered from `ACHIEVEMENTS.md`:
+
+![Achievement trigger table](docs/table.png)
+
+
 ## Status: frozen, but updated on request
 
 - **No new versions.** `v1.0.0` is and stays the latest release. There will be no v1.0.1, v1.1.0 or any other version of this repository.
